@@ -93,7 +93,7 @@ export const LoginPaciente: React.FC = () => {
           </div>
 
           <div className="mt-4 pt-4 border-t">
-            <Link to="/" className="block text-center text-sm" style={{ color: dentalColors.primary }}>
+            <Link to="/turnos" className="block text-center text-sm" style={{ color: dentalColors.primary }}>
               Reservar un turno
             </Link>
           </div>

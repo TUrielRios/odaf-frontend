@@ -171,10 +171,10 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
     <div className="min-h-screen bg-slate-50 font-sans text-slate-900 antialiased">
       <header className="border-b border-slate-200 bg-white">
         <div className="mx-auto flex h-24 max-w-6xl items-center justify-between px-5 sm:px-8">
-          <a href="/inicio" className="transition-all duration-200 hover:opacity-80" aria-label="Ir al inicio de ODAF">
+          <a href="/" className="transition-all duration-200 hover:opacity-80" aria-label="Ir al inicio de ODAF">
             <img src="/assets/odaf-logo.png" alt="ODAF Odontología" className="h-12 w-auto sm:h-14" />
           </a>
-          <a href="/inicio" className="group flex items-center gap-2 text-xs font-bold text-slate-600 transition-all duration-200 hover:text-slate-950">
+          <a href="/" className="group flex items-center gap-2 text-xs font-bold text-slate-600 transition-all duration-200 hover:text-slate-950">
             <ArrowLeft className="h-4 w-4 transition-transform duration-200 group-hover:-translate-x-1" />
             Volver al inicio
           </a>

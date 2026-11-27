@@ -120,7 +120,7 @@ export const MisTurnos: React.FC = () => {
             No hay turnos en esta categoria
           </h3>
           <Link
-            to="/"
+            to="/turnos"
             className="inline-block mt-4 px-6 py-2 rounded-lg text-white font-medium"
             style={{ backgroundColor: dentalColors.primary }}
           >

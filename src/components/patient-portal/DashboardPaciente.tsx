@@ -97,7 +97,7 @@ export const DashboardPaciente: React.FC = () => {
             No tenes turnos proximos
           </h3>
           <Link
-            to="/"
+            to="/turnos"
             className="inline-block mt-4 px-6 py-2 rounded-lg text-white font-medium"
             style={{ backgroundColor: dentalColors.primary }}
           >

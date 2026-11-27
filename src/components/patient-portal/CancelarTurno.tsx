@@ -83,7 +83,7 @@ export const CancelarTurno: React.FC = () => {
             Ver Mis Turnos
           </Link>
           <Link
-            to="/"
+            to="/turnos"
             className="px-6 py-3 rounded-lg font-medium border"
             style={{ borderColor: dentalColors.gray300, color: dentalColors.gray700 }}
           >
